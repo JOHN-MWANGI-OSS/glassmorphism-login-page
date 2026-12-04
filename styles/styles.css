@@ -83,3 +83,28 @@ label {
     font-size: 1.5rem;
     font-weight: bold;
 }
+
+.password-toggle {
+    position: relative;
+}
+
+img {
+    position: absolute;
+    top: 15%;
+    left: 375px;
+    z-index: 99;
+}
+
+input[type="password"] {
+    padding-right: 2rem;
+}
+
+input:not([type="checkbox"], [type="submit"]){
+    color: black;
+    font-weight: bold;
+}
+
+input:not([type="checkbox"], [type="submit"]):focus {
+    border: none;
+    outline: 2px solid white;
+}
