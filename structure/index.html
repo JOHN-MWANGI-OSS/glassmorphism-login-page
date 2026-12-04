@@ -1,29 +1,42 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Glassmorphism login page</title>
-    <link rel="stylesheet" href="../styles/styles.css">
-</head>
-<body>
-        <div class="login-container">
-            <h1>Welcome</h1>
-            <form action="" method="">
-                <label for="name">Name:</label>
-                <input name="name" id="name" required type="text" placeholder="eg., John doe">
+    <link rel="stylesheet" href="../styles/styles.css" />
+  </head>
+  <body>
+    <div class="login-container">
+      <h1>Welcome</h1>
+      <form action="" method="">
+        <div class="float-name">
+          <input name="name" id="name" required type="text" placeholder=" " />
+          <label for="name">Name:</label>
+        </div>
 
-                <label for="email">Email:</label>
-                <input name="email" id="email" id="email" required type="email" placeholder="eg., johndoe@gmail.com">
+        <div class="float-email">
+          <input
+            name="email"
+            id="email"
+            id="email"
+            required
+            type="email"
+            placeholder=" "
+          />
+          <label for="email">Email:</label>
+        </div>
 
-                <label for="password">Password:</label>
-                <input name="password" type="password" id="password">
+        <div class="float-password">
+          <input name="password" type="password" id="password" />
+          <label for="password">Password:</label>
+        </div>
 
-                <input type="checkbox" id="agree">
-                <label for="agree">I agree to the terms and conditions</label>
+        <input type="checkbox" id="agree" />
+        <label for="agree">I agree to the terms and conditions</label>
 
-                <input type="submit" value="Login">
-            </form>
-        </div>F
-</body>
+        <input type="submit" value="Login" />
+      </form>
+    </div>
+  </body>
 </html>
