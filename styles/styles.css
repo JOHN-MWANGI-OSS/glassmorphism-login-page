@@ -1,4 +1,6 @@
-*, ::before, ::after {
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*, *::before, *::after {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
@@ -9,5 +11,75 @@ html {
 }
 
 :root {
-    --bg-image: url()
+   --bg-desktop: url('../assets/download\ \(2\).jpg');
+   --bg-phone: url('../assets/download\ \(3\).jpg');
+   --desktop-width: 30%;
+   --container-color: rgba(255, 255, 255, 0.268);
+   --desktop-padding: 2.5rem;
+}
+
+body {
+    font-family: roboto, sans-serif;
+    background: var(--bg-desktop) center / cover no-repeat;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-container {
+    width: var(--desktop-width);
+    background-color: rgba(255, 255, 255, 0.268);
+    border-radius: 1rem;
+    padding: var(--desktop-padding);
+    backdrop-filter: blur(8px);
+    border: 2px solid white;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.441);
+}
+
+.login-container h1 {
+    text-align: center;
+    color: #ddd;
+    font-weight: bold;
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+input:not(input[type="checkbox"])  {
+    display: block;
+    width: 100%;
+    padding: 1rem;
+    border-radius: 0.8rem;
+    border: 1px solid white;
+    background: var(--container-color);
+}
+
+input[type="password"] {
+    margin-bottom: 2rem;
+}
+
+input[type="submit"] {
+    margin: 2rem 0;
+    cursor: pointer;
+    color: #ddd;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+input[type="submit"]:hover {
+    outline: 3px solid white;
+    backdrop-filter: blur(10px);
+    color: white;
+}
+
+label:not(label[for="agree"]) {
+    display: block;
+    margin:2rem 0;
+}
+
+label {
+    color: #ddd;
+    font-size: 1.5rem;
+    font-weight: bold;
 }
