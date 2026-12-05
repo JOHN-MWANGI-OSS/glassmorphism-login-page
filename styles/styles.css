@@ -114,4 +114,29 @@ input[type="checkbox"]::before {
 
 input[type="checkbox"]:checked::before {
     transform: rotate(45deg) scale(1);
+}   
+ 
+.password-toggle {
+    position: relative;
+}
+
+img {
+    position: absolute;
+    top: 15%;
+    left: 375px;
+    z-index: 99;
+}
+
+input[type="password"] {
+    padding-right: 2rem;
+}
+
+input:not([type="checkbox"], [type="submit"]){
+    color: black;
+    font-weight: bold;
+}
+
+input:not([type="checkbox"], [type="submit"]):focus {
+    border: none;
+    outline: 2px solid white;
 }

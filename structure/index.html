@@ -1,29 +1,47 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Glassmorphism login page</title>
-    <link rel="stylesheet" href="../styles/styles.css">
-</head>
-<body>
-        <div class="login-container">
-            <h1>Welcome</h1>
-            <form action="" method="">
-                <label for="name">Name:</label>
-                <input name="name" id="name" required type="text" placeholder="eg., John doe">
+    <link rel="stylesheet" href="../styles/styles.css" />
+  </head>
+  <body>
+    <div class="login-container">
+      <h1>Welcome</h1>
+      <form action="" method="">
+        <label for="name">Name:</label>
+        <input
+          name="name"
+          id="name"
+          required
+          type="text"
+          placeholder="eg., John doe"
+          autofocus
+        />
 
-                <label for="email">Email:</label>
-                <input name="email" id="email" id="email" required type="email" placeholder="eg., johndoe@gmail.com">
+        <label for="email">Email:</label>
+        <input
+          name="email"
+          id="email"
+          id="email"
+          required
+          type="email"
+          placeholder="eg., johndoe@gmail.com"
+        />
 
-                <label for="password">Password:</label>
-                <input name="password" type="password" id="password">
+        <label for="password">Password:</label>
+        <div class="password-toggle">
+          <img src="../assets/visibility_off_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt="password-toggle">
+          <input name="password" type="password" id="password" />
+        </div>
 
-                <input type="checkbox" id="agree" checked>
-                <label for="agree">I agree to the terms and conditions</label>
+        <input type="checkbox" id="agree" />
+        <label for="agree">I agree to the terms and conditions</label>
 
-                <input type="submit" value="Login">
-            </form>
-        </div>F
-</body>
+        <input type="submit" value="Login" />
+      </form>
+    </div>
+    F
+  </body>
 </html>
